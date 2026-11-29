@@ -613,4 +613,7 @@ A70896843FB9EA0A30F4A9F9CA443135552F0157 Superturrican2_SNES          -- Super T
 64D3D6334F38C8B10E819FCFB874CA9DCE13B5D3 WheelOfFortune_NES           -- Wheel of Fortune (NES)
 BF9BA30D9B54701BF744EB3284C0B5937FBD6533 WheelOfFortune_Family_NES    -- Wheel of Fortune - Family Edition (NES)
 AAF2397CF3D0080E89DF096D2DC46A4E5F043F89 WheelOfFortune_Junior_NES    -- Wheel of Fortune - Junior Edition (NES)
+
+A0DF4E24B553F3F73107702A6419DDDFD893B8E2 QuizDragons_ARC              -- Quiz & Dragons: Capcom Quiz Game (USA 920701)
+B5117AE4CF2370E51DF37AAAA3DF7995AAB140A9 Aliens_ARC                   -- Aliens (World set 1) (Arcade)
 # You can add your own hashes for romhacks etc. by creating a file called "chaos-shuffler-hashes.user.dat" with the same format as this one
